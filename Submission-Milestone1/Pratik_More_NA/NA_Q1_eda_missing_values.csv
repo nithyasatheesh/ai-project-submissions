@@ -1,0 +1,14 @@
+,missing_count,missing_pct,dtype
+ID,0,0.0,str
+Age,2,0.007,float64
+Gender,898,2.927,str
+TB,644,2.099,float64
+DB,558,1.819,float64
+Alkphos,797,2.598,float64
+Sgpt,538,1.754,float64
+Sgot,463,1.509,float64
+TP,464,1.513,float64
+ALB,494,1.61,float64
+A/G Ratio,559,1.822,float64
+City_Code,0,0.0,str
+State_Code,0,0.0,str
