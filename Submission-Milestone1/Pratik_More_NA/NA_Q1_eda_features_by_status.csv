@@ -1,9 +1,0 @@
-variable,liver_median,nonliver_median,median_ratio_liver_over_non,P_liver_gt_non,mannwhitney_p
-TB,1.4,0.8,1.75,0.69855,0.0
-DB,0.5,0.2,2.5,0.69303,0.0
-Alkphos,230.0,186.0,1.23656,0.67467,0.0
-Sgpt,41.0,27.0,1.51852,0.68811,0.0
-Sgot,54.0,29.0,1.86207,0.70135,0.0
-TP,6.6,6.6,1.0,0.48269,0.0
-ALB,3.0,3.3,0.90909,0.39398,0.0
-A/G Ratio,0.9,1.0,0.9,0.38159,0.0
